@@ -10,6 +10,7 @@
 export const LIVE_ORIGINS = [
   "https://skhhcss-eng.github.io",
   "https://learning.hcs.edu.hk",
+  "https://eng.hcs.edu.hk",
 ];
 
 const DEEPSEEK_URL = "https://api.deepseek.com/chat/completions";

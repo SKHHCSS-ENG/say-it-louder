@@ -29,6 +29,8 @@ const speakNode = {
 
 test("live origins include the SIL Pages host", () => {
   assert.ok(LIVE_ORIGINS.includes("https://skhhcss-eng.github.io"));
+  assert.ok(LIVE_ORIGINS.includes("https://learning.hcs.edu.hk"));
+  assert.ok(LIVE_ORIGINS.includes("https://eng.hcs.edu.hk"));
 });
 
 test("worker source has no Ask, Dict, or Explain paths", () => {
